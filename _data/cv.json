@@ -1,0 +1,198 @@
+{
+  "basics": {
+    "affiliation": "ROBIN Lab, DGIST",
+    "email": "leejh9396@dgist.ac.kr",
+    "github": "https://github.com/junhyeoklee9396",
+    "headline": "Undergraduate Researcher in Robotics",
+    "linkedin": "https://www.linkedin.com/in/junhyeok-lee-9474b6400",
+    "location": "Daegu, Korea",
+    "name": "Junhyeok Lee",
+    "name_local": "이준혁",
+    "orcid": "https://orcid.org/0009-0005-6664-2262",
+    "summary": "I am an undergraduate researcher at the ROBIN Lab, DGIST, studying robot learning that transfers to real robots. My work spans physical property identification of articulated objects, bimanual reinforcement learning, and quantized VLA models."
+  },
+  "interests": [
+    "Real-to-sim-to-real transfer for robot manipulation",
+    "Physical property identification of articulated objects",
+    "Bimanual manipulation with reinforcement learning",
+    "Efficient vision-language-action (VLA) models for deployment"
+  ],
+  "coursework": [],
+  "education": [
+    {
+      "degree": "B.S.",
+      "details": [],
+      "end": "2028.02 (expected)",
+      "gpa": "3.67/4.30",
+      "major": "Mechanical Engineering & Electrical Engineering",
+      "school": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+      "start": "2021.02"
+    }
+  ],
+  "research": [
+    {
+      "advisor": "Yongseok Lee",
+      "bullets": [
+        "Defined the problem of part-wise physical property identification for articulated objects and proposed a human-in-the-loop measurement loop for PIVOT.",
+        "Formulated the measurement model, identifiability analysis, and information-gain-based joint configuration selection, and implemented the estimator.",
+        "Ran the simulation chain experiments, analyzed the density results, and generated sim-ready assets through URDF export.",
+        "Wrote the problem statement for BARS-RL and the part-wise density identification section of a KSME conference paper."
+      ],
+      "end": "present",
+      "lab": "ROBIN Lab",
+      "links": [],
+      "org": "DGIST",
+      "role": "Undergraduate Researcher",
+      "start": "2026.04"
+    },
+    {
+      "advisor": "Sukho Song, Sang-Chul Lee",
+      "bullets": [
+        "Contributed to the Isaac Sim virtual environment, the fine-tuning dataset, and the OpenVLA LoRA fine-tuning code for the MyCobot 280 M5.",
+        "Installed and operated the MyCobot 280 M5 hardware for the project.",
+        "Designed a Fin Ray gripper and a flange adapter plate in CAD for the MyCobot 280 M5.",
+        "Contributed to a team project on compressing a vision-language-action (VLA) model to 1.58 bits for real-time use on a Jetson Orin, and to the related quantized VLA papers."
+      ],
+      "end": "present",
+      "lab": "Undergraduate Group Research Program (UGRP)",
+      "links": [],
+      "org": "DGIST",
+      "role": "Undergraduate Researcher",
+      "start": "2026.01"
+    },
+    {
+      "advisor": "Hyunki Lee",
+      "bullets": [
+        "Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in the TPAMI submission.",
+        "Annotated real-world video data to build ground-truth datasets for vision-based control.",
+        "Designed symmetric 3D object models in CAD to validate vision-based object detection.",
+        "Implemented camera-robot calibration and ROS2 control pipelines."
+      ],
+      "end": "2026.06",
+      "lab": "Division of Intelligent Robotics",
+      "links": [],
+      "org": "DGIST",
+      "role": "Undergraduate Researcher",
+      "start": "2025.10"
+    },
+    {
+      "advisor": "Sukho Song",
+      "bullets": [
+        "Reviewed the state of the art in next-generation humanoid hand mechanisms and end-effector types.",
+        "Proposed a magnetism-based simulation pipeline to predict the kinematic behavior of soft robotic grippers."
+      ],
+      "end": "2026.04",
+      "lab": "Department of Robotics and Mechatronics Engineering",
+      "links": [],
+      "org": "DGIST",
+      "role": "Undergraduate Researcher",
+      "start": "2026.02"
+    }
+  ],
+  "publications": [
+    {
+      "authors": "Junhyeok Lee*, Yuseong Cheon*, Sangwoo Han, Chihun Yu, Hyesung Lee, Jeongseob Lee, Yongseok Lee",
+      "links": [],
+      "status": "under review",
+      "title": "PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects",
+      "venue": "IEEE International Conference on Robotics and Automation (ICRA 2027)",
+      "year": "2026"
+    },
+    {
+      "authors": "Minjae Kim, Junhyeok Lee, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee",
+      "links": [],
+      "status": "under review",
+      "title": "BARS-RL: Bimanual Articulated-object manipulation under Resistance with Stabilization",
+      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "year": "2026"
+    },
+    {
+      "authors": "Sa Bin Park, Ji Hoo Jeong, Junhyeok Lee, Suk Chan Lee, Sang-Chul Lee, Sukho Song",
+      "links": [],
+      "status": "under review",
+      "title": "Beyond Scalar Recovery: Residual Geometry in Quantized Vision-Language-Action Models",
+      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "year": "2026"
+    },
+    {
+      "authors": "John Prada*, Ho-Gun Ha*, Junhyeok Lee, Hyunki Lee",
+      "links": [],
+      "status": "under review",
+      "title": "Group-Orbit Exploration: Symmetry-Aware Reinforcement Learning for Push-and-Grasp Robotic Manipulation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+      "year": "2026"
+    },
+    {
+      "authors": "Hyesung Lee, Junhyeok Lee, Kyutae Lee, Yongseok Lee",
+      "links": [],
+      "status": "accepted",
+      "title": "Visuo-Physical Hybrid 3DGS Reconstruction of Articulated Objects for Sim-to-Real Manipulation Learning",
+      "venue": "KSME Fall Conference (in Korean)",
+      "year": "2026"
+    },
+    {
+      "authors": "Sa Bin Park, Ji Hoo Jeong, Suk Chan Lee, Junhyeok Lee, Sang-Chul Lee, Sukho Song",
+      "links": [],
+      "status": "accepted",
+      "title": "Network-Depth-Aware Selective Ternarization for Vision-Language-Action Models",
+      "venue": "The 7th Korea Artificial Intelligence Conference (in Korean)",
+      "year": "2026"
+    },
+    {
+      "authors": "Ji Hoo Jeong, Sa Bin Park, Junhyeok Lee, Suk Chan Lee, Sang-Chul Lee, Sukho Song",
+      "links": [],
+      "status": "accepted",
+      "title": "Fine-Tuning a Vision-Language-Action Teacher Model for a Low-Cost Robot Arm",
+      "venue": "The 7th Korea Artificial Intelligence Conference (in Korean)",
+      "year": "2026"
+    }
+  ],
+  "projects": [],
+  "awards": [
+    {
+      "date": "2021 Spring, 2025 Fall",
+      "details": "Awarded for a GPA above 4.00/4.30 in the semester.",
+      "name": "DGIST Dean's List",
+      "org": "DGIST"
+    }
+  ],
+  "talks": [],
+  "activities": [
+    {
+      "details": [
+        "Prepared and demonstrated SO-101 teleoperation, dataset collection, and LeRobot ACT policy training for the course.",
+        "Prepared and demonstrated SLAM with an Intel RealSense D455 for the course."
+      ],
+      "end": "present",
+      "org": "DGIST AI School",
+      "role": "Teaching Assistant, AI School Basic Course",
+      "start": "2026.08"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": "Python, C++, C#"
+    },
+    {
+      "category": "Robotics",
+      "items": "ROS 2, camera-robot calibration, URDF, SLAM, LeRobot (SO-101), MyCobot 280"
+    },
+    {
+      "category": "Machine Learning",
+      "items": "PyTorch, OpenVLA (LoRA fine-tuning), LeRobot ACT, YOLO"
+    },
+    {
+      "category": "Simulation",
+      "items": "Isaac Sim, Unity"
+    },
+    {
+      "category": "Hardware & Design",
+      "items": "SolidWorks, Intel RealSense D455"
+    },
+    {
+      "category": "Tools",
+      "items": "Adobe Illustrator, Adobe Premiere Pro"
+    }
+  ]
+}
