@@ -163,10 +163,19 @@
         "Prepared and demonstrated SO-101 teleoperation, dataset collection, and LeRobot ACT policy training for the course.",
         "Prepared and demonstrated SLAM with an Intel RealSense D455 for the course."
       ],
-      "end": "present",
+      "end": "2026.12",
       "org": "DGIST AI School",
       "role": "Teaching Assistant, AI School Basic Course",
       "start": "2026.08"
+    },
+    {
+      "role": "Exchange Student",
+      "org": "University of California, Los Angeles (UCLA), DGIST FGLP",
+      "details": [
+        "Participated in the DGIST FGLP summer exchange program at UCLA."
+      ],
+      "start": "2022.06",
+      "end": "2022.08"
     }
   ],
   "skills": [

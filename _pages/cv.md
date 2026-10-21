@@ -51,9 +51,11 @@ Honors & Awards
 
 Activities
 ======
-* **Teaching Assistant, AI School Basic Course**, DGIST AI School (2026.08 – present)
+* **Teaching Assistant, AI School Basic Course**, DGIST AI School (2026.08 – 2026.12)
   * Prepared and demonstrated SO-101 teleoperation, dataset collection, and LeRobot ACT policy training for the course.
   * Prepared and demonstrated SLAM with an Intel RealSense D455 for the course.
+* **Exchange Student**, University of California, Los Angeles (UCLA), DGIST FGLP (2022.06 – 2022.08)
+  * Participated in the DGIST FGLP summer exchange program at UCLA.
 
 Skills
 ======
