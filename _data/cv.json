@@ -9,6 +9,7 @@
     "name": "Junhyeok Lee",
     "name_local": "이준혁",
     "orcid": "https://orcid.org/0009-0005-6664-2262",
+    "scholar": "",
     "summary": "I am an undergraduate researcher at the ROBIN Lab, DGIST, studying robot learning that transfers to real robots. My work spans physical property identification of articulated objects, bimanual reinforcement learning, and quantized VLA models."
   },
   "interests": [
@@ -99,7 +100,7 @@
       "year": "2026"
     },
     {
-      "authors": "Minjae Kim, Junhyeok Lee, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee",
+      "authors": "Minjae Kim*, Junhyeok Lee*, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee",
       "links": [],
       "status": "under review",
       "title": "BARS-RL: Bimanual Articulated-object manipulation under Resistance with Stabilization",
@@ -169,13 +170,13 @@
       "start": "2026.08"
     },
     {
-      "role": "Exchange Student",
-      "org": "University of California, Los Angeles (UCLA), DGIST FGLP",
       "details": [
         "Participated in the DGIST FGLP summer exchange program at UCLA."
       ],
-      "start": "2022.06",
-      "end": "2022.08"
+      "end": "2022.08",
+      "org": "University of California, Los Angeles (UCLA), DGIST FGLP",
+      "role": "Exchange Student",
+      "start": "2022.06"
     }
   ],
   "skills": [
