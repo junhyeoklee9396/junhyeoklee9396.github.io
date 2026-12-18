@@ -64,7 +64,7 @@
     {
       "advisor": "Hyunki Lee",
       "bullets": [
-        "Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in the TPAMI submission.",
+        "Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in a paper under review.",
         "Annotated real-world video data to build ground-truth datasets for vision-based control.",
         "Designed symmetric 3D object models in CAD to validate vision-based object detection.",
         "Implemented camera-robot calibration and ROS2 control pipelines."
@@ -96,7 +96,7 @@
       "links": [],
       "status": "under review",
       "title": "PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects",
-      "venue": "IEEE International Conference on Robotics and Automation (ICRA 2027)",
+      "venue": "",
       "year": "2026"
     },
     {
@@ -104,7 +104,7 @@
       "links": [],
       "status": "under review",
       "title": "BARS-RL: Bimanual Articulated-object manipulation under Resistance with Stabilization",
-      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "venue": "",
       "year": "2026"
     },
     {
@@ -112,7 +112,7 @@
       "links": [],
       "status": "under review",
       "title": "Beyond Scalar Recovery: Residual Geometry in Quantized Vision-Language-Action Models",
-      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "venue": "",
       "year": "2026"
     },
     {
@@ -120,7 +120,7 @@
       "links": [],
       "status": "under review",
       "title": "Group-Orbit Exploration: Symmetry-Aware Reinforcement Learning for Push-and-Grasp Robotic Manipulation",
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+      "venue": "",
       "year": "2026"
     },
     {

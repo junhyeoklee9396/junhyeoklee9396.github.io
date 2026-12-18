@@ -28,7 +28,7 @@ Research Experience
   * Contributed to a team project on compressing a vision-language-action (VLA) model to 1.58 bits for real-time use on a Jetson Orin, and to the related quantized VLA papers.
 * **Undergraduate Researcher**, Division of Intelligent Robotics, DGIST (2025.10 – 2026.06)
   * Advisor: Hyunki Lee
-  * Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in the TPAMI submission.
+  * Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in a paper under review.
   * Annotated real-world video data to build ground-truth datasets for vision-based control.
   * Designed symmetric 3D object models in CAD to validate vision-based object detection.
   * Implemented camera-robot calibration and ROS2 control pipelines.
