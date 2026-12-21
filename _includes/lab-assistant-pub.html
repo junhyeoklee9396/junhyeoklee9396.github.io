@@ -1,0 +1,12 @@
+{% comment %}Lab Assistant: 논문 한 줄 (jonbarron.info 스타일). 앱이 다시 쓰는 파일이에요.{% endcomment %}
+{% include base_path %}
+<div class="la-pub">
+  {% if post.image %}<div class="la-pub-img"><img src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="" loading="lazy"></div>{% endif %}
+  <div class="la-pub-body">
+    <a class="la-pub-title" href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ base_path }}{{ post.url }}{% endif %}">{{ post.title }}</a><br>
+    {% if post.authors %}<span class="la-pub-authors">{{ post.authors }}</span><br>{% endif %}
+    {% if post.venue %}<em>{{ post.venue }}</em>, {% endif %}{% if post.year %}{{ post.year }}{% else %}{{ post.date | date: "%Y" }}{% endif %}{% if post.category == 'preprints' and post.status %} <span class="la-pub-status">({{ post.status }})</span>{% endif %}
+    {% assign links = post.content | strip | remove: '<p>' | remove: '</p>' | replace: ' · ', ' / ' %}{% if links != '' %}<br><span class="la-pub-links">{{ links }}</span>{% endif %}
+    {% if post.summary %}<p class="la-pub-summary">{{ post.summary }}</p>{% endif %}
+  </div>
+</div>

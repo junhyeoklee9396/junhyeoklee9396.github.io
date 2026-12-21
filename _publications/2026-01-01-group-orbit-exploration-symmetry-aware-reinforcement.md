@@ -6,6 +6,8 @@ permalink: "/publication/2026-01-01-group-orbit-exploration-symmetry-aware-reinf
 date: 2026-01-01 23:56:00
 status: "under review"
 citation: "John Prada*, Ho-Gun Ha*, <b>Junhyeok Lee</b>, Hyunki Lee (2026). &quot;Group-Orbit Exploration: Symmetry-Aware Reinforcement Learning for Push-and-Grasp Robotic Manipulation.&quot; (under review)."
+authors: "John Prada*, Ho-Gun Ha*, <b>Junhyeok Lee</b>, Hyunki Lee"
+year: "2026"
 generated: lab-assistant-cv
 ---
 
