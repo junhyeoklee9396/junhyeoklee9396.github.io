@@ -97,23 +97,21 @@
       "status": "under review",
       "title": "PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects",
       "venue": "",
-      "year": "2026"
+      "year": "2026",
+      "summary": "A human-in-the-loop pipeline in which a robot arm with a force-torque sensor identifies the volume and density of each part of an articulated object, producing sim-ready assets that move like the real object.",
+      "image": "/images/publications/pivot.jpg"
     },
     {
       "authors": "Minjae Kim*, Junhyeok Lee*, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee",
       "links": [],
-      "status": "under review",
+      "status": "accepted",
       "title": "BARS-RL: Bimanual Articulated-object manipulation under Resistance with Stabilization",
-      "venue": "",
-      "year": "2026"
-    },
-    {
-      "authors": "Sa Bin Park, Ji Hoo Jeong, Junhyeok Lee, Suk Chan Lee, Sang-Chul Lee, Sukho Song",
-      "links": [],
-      "status": "under review",
-      "title": "Beyond Scalar Recovery: Residual Geometry in Quantized Vision-Language-Action Models",
-      "venue": "",
-      "year": "2026"
+      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "year": "2027",
+      "publication_type": "conference",
+      "venue_id": "ICLR",
+      "summary": "A reinforcement learning policy that splits force between a pulling arm and a holding arm to open unanchored articulated objects such as microwaves, without observing their opening resistance or friction.",
+      "image": "/images/publications/bars-rl.jpg"
     },
     {
       "authors": "John Prada*, Ho-Gun Ha*, Junhyeok Lee, Hyunki Lee",
@@ -121,7 +119,9 @@
       "status": "under review",
       "title": "Group-Orbit Exploration: Symmetry-Aware Reinforcement Learning for Push-and-Grasp Robotic Manipulation",
       "venue": "",
-      "year": "2026"
+      "year": "2026",
+      "summary": "Symmetry-aware exploration for PPO that tries rotated versions of each action during rollout, making push-and-grasp learning faster and more robust from simulation to the real robot.",
+      "image": "/images/publications/group-orbit.jpg"
     },
     {
       "authors": "Hyesung Lee, Junhyeok Lee, Kyutae Lee, Yongseok Lee",
@@ -129,7 +129,9 @@
       "status": "accepted",
       "title": "Visuo-Physical Hybrid 3DGS Reconstruction of Articulated Objects for Sim-to-Real Manipulation Learning",
       "venue": "KSME Fall Conference (in Korean)",
-      "year": "2026"
+      "year": "2026",
+      "summary": "Turns a single static scan into a simulation-ready articulated asset, keeping 3D Gaussians for rendering and a refined mesh for contact, with physical properties estimated by robot exploration.",
+      "image": "/images/publications/visuo-physical-3dgs.jpg"
     },
     {
       "authors": "Sa Bin Park, Ji Hoo Jeong, Suk Chan Lee, Junhyeok Lee, Sang-Chul Lee, Sukho Song",
@@ -137,7 +139,9 @@
       "status": "accepted",
       "title": "Network-Depth-Aware Selective Ternarization for Vision-Language-Action Models",
       "venue": "The 7th Korea Artificial Intelligence Conference (in Korean)",
-      "year": "2026"
+      "year": "2026",
+      "summary": "Ternary-quantizing the least depth-sensitive layers of a VLA model first keeps action errors far below random or projection-based layer selection, toward real-time edge deployment.",
+      "image": "/images/publications/ternarization.png"
     },
     {
       "authors": "Ji Hoo Jeong, Sa Bin Park, Junhyeok Lee, Suk Chan Lee, Sang-Chul Lee, Sukho Song",
@@ -145,7 +149,9 @@
       "status": "accepted",
       "title": "Fine-Tuning a Vision-Language-Action Teacher Model for a Low-Cost Robot Arm",
       "venue": "The 7th Korea Artificial Intelligence Conference (in Korean)",
-      "year": "2026"
+      "year": "2026",
+      "summary": "Explains why fine-tuning a VLA model for a low-cost arm can lower the loss yet fail to control the robot, and fixes it with action chunking and removal of data leakage.",
+      "image": "/images/publications/vla-teacher.png"
     }
   ],
   "projects": [],
