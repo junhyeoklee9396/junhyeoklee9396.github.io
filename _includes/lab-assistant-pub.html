@@ -1,7 +1,7 @@
 {% comment %}Lab Assistant: 논문 한 줄 (jonbarron.info 스타일). 앱이 다시 쓰는 파일이에요.{% endcomment %}
 {% include base_path %}
 <div class="la-pub">
-  {% if post.image %}<div class="la-pub-img"><img src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="" loading="lazy"></div>{% endif %}
+  {% if post.video %}<div class="la-pub-img"><video src="{% if post.video contains '://' %}{{ post.video }}{% else %}{{ post.video | relative_url }}{% endif %}"{% if post.image %} poster="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}"{% endif %} autoplay muted loop playsinline preload="metadata"></video></div>{% elsif post.image %}<div class="la-pub-img"><img src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="" loading="lazy"></div>{% endif %}
   <div class="la-pub-body">
     <a class="la-pub-title" href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ base_path }}{{ post.url }}{% endif %}">{{ post.title }}</a><br>
     {% if post.authors %}<span class="la-pub-authors">{{ post.authors }}</span><br>{% endif %}

@@ -8,7 +8,8 @@ status: "under review"
 citation: "<b>Junhyeok Lee</b>*, Yuseong Cheon*, Sangwoo Han, Chihun Yu, Hyesung Lee, Jeongseob Lee, Yongseok Lee (2026). &quot;PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects.&quot; (under review)."
 authors: "<b>Junhyeok Lee</b>*, Yuseong Cheon*, Sangwoo Han, Chihun Yu, Hyesung Lee, Jeongseob Lee, Yongseok Lee"
 year: "2026"
-image: "/images/publications/pivot.jpg"
+image: "/images/publications/pivot-poster.jpg"
+video: "/images/publications/pivot.mp4"
 summary: "A human-in-the-loop pipeline in which a robot arm with a force-torque sensor identifies the volume and density of each part of an articulated object, producing sim-ready assets that move like the real object."
 generated: lab-assistant-cv
 ---
