@@ -42,7 +42,7 @@
       "end": "present",
       "lab": "ROBIN Lab",
       "links": [],
-      "org": "DGIST",
+      "org": "Department of Robotics and Mechatronics Engineering, DGIST",
       "role": "Undergraduate Researcher",
       "start": "2026.04"
     },
@@ -54,7 +54,7 @@
         "Designed a Fin Ray gripper and a flange adapter plate in CAD for the MyCobot 280 M5.",
         "Contributed to a team project on compressing a vision-language-action (VLA) model to 1.58 bits for real-time use on a Jetson Orin, and to the related quantized VLA papers."
       ],
-      "end": "present",
+      "end": "2026.12",
       "lab": "Undergraduate Group Research Program (UGRP)",
       "links": [],
       "org": "DGIST",
@@ -83,9 +83,9 @@
         "Proposed a magnetism-based simulation pipeline to predict the kinematic behavior of soft robotic grippers."
       ],
       "end": "2026.04",
-      "lab": "Department of Robotics and Mechatronics Engineering",
+      "lab": "Bio-integrated Robotics Lab (BiRL)",
       "links": [],
-      "org": "DGIST",
+      "org": "Department of Robotics and Mechatronics Engineering, DGIST",
       "role": "Undergraduate Researcher",
       "start": "2026.02"
     }

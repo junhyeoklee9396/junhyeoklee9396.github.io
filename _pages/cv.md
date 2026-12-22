@@ -14,13 +14,13 @@ Education
 
 Research Experience
 ======
-* **Undergraduate Researcher**, ROBIN Lab, DGIST (2026.04 – present)
+* **Undergraduate Researcher**, ROBIN Lab, Department of Robotics and Mechatronics Engineering, DGIST (2026.04 – present)
   * Advisor: Yongseok Lee
   * Defined the problem of part-wise physical property identification for articulated objects and proposed a human-in-the-loop measurement loop for PIVOT.
   * Formulated the measurement model, identifiability analysis, and information-gain-based joint configuration selection, and implemented the estimator.
   * Ran the simulation chain experiments, analyzed the density results, and generated sim-ready assets through URDF export.
   * Wrote the problem statement for BARS-RL and the part-wise density identification section of a KSME conference paper.
-* **Undergraduate Researcher**, Undergraduate Group Research Program (UGRP), DGIST (2026.01 – present)
+* **Undergraduate Researcher**, Undergraduate Group Research Program (UGRP), DGIST (2026.01 – 2026.12)
   * Advisor: Sukho Song, Sang-Chul Lee
   * Contributed to the Isaac Sim virtual environment, the fine-tuning dataset, and the OpenVLA LoRA fine-tuning code for the MyCobot 280 M5.
   * Installed and operated the MyCobot 280 M5 hardware for the project.
@@ -32,7 +32,7 @@ Research Experience
   * Annotated real-world video data to build ground-truth datasets for vision-based control.
   * Designed symmetric 3D object models in CAD to validate vision-based object detection.
   * Implemented camera-robot calibration and ROS2 control pipelines.
-* **Undergraduate Researcher**, Department of Robotics and Mechatronics Engineering, DGIST (2026.02 – 2026.04)
+* **Undergraduate Researcher**, Bio-integrated Robotics Lab (BiRL), Department of Robotics and Mechatronics Engineering, DGIST (2026.02 – 2026.04)
   * Advisor: Sukho Song
   * Reviewed the state of the art in next-generation humanoid hand mechanisms and end-effector types.
   * Proposed a magnetism-based simulation pipeline to predict the kinematic behavior of soft robotic grippers.
