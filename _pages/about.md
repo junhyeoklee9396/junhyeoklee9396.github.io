@@ -23,6 +23,6 @@ I am an undergraduate researcher at the ROBIN Lab, DGIST, studying robot learnin
 - 2026.04 – Present · Undergraduate Researcher, ROBIN Lab, Department of Robotics and Mechatronics Engineering, DGIST (Advisor: Yongseok Lee)
 - 2026.02 – 2026.04 · Undergraduate Researcher, Bio-integrated Robotics Lab (BiRL), Department of Robotics and Mechatronics Engineering, DGIST (Advisor: Sukho Song)
 - 2026.01 – 2026.12 · Undergraduate Researcher, Undergraduate Group Research Program (UGRP), DGIST (Advisor: Sukho Song, Sang-Chul Lee)
-- 2025.10 – 2026.06 · Undergraduate Researcher, Division of Intelligent Robotics, DGIST (Advisor: Hyunki Lee)
+- 2025.10 – 2026.06 · Undergraduate Researcher, Camera Culture Group (CCG), Division of Intelligent Robotics, DGIST (Advisor: Hyunki Lee)
 
 <!-- lab-assistant:cv end -->

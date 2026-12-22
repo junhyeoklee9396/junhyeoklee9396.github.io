@@ -26,7 +26,7 @@ Research Experience
   * Installed and operated the MyCobot 280 M5 hardware for the project.
   * Designed a Fin Ray gripper and a flange adapter plate in CAD for the MyCobot 280 M5.
   * Contributed to a team project on compressing a vision-language-action (VLA) model to 1.58 bits for real-time use on a Jetson Orin, and to the related quantized VLA papers.
-* **Undergraduate Researcher**, Division of Intelligent Robotics, DGIST (2025.10 – 2026.06)
+* **Undergraduate Researcher**, Camera Culture Group (CCG), Division of Intelligent Robotics, DGIST (2025.10 – 2026.06)
   * Advisor: Hyunki Lee
   * Built a randomized virtual environment in Unity and generated a 15,000-image synthetic dataset for YOLO training, used in a paper under review.
   * Annotated real-world video data to build ground-truth datasets for vision-based control.
