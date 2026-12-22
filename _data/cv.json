@@ -47,6 +47,19 @@
       "start": "2026.04"
     },
     {
+      "advisor": "Sukho Song",
+      "bullets": [
+        "Reviewed the state of the art in next-generation humanoid hand mechanisms and end-effector types.",
+        "Proposed a magnetism-based simulation pipeline to predict the kinematic behavior of soft robotic grippers."
+      ],
+      "end": "2026.04",
+      "lab": "Bio-integrated Robotics Lab (BiRL)",
+      "links": [],
+      "org": "Department of Robotics and Mechatronics Engineering, DGIST",
+      "role": "Undergraduate Researcher",
+      "start": "2026.02"
+    },
+    {
       "advisor": "Sukho Song, Sang-Chul Lee",
       "bullets": [
         "Contributed to the Isaac Sim virtual environment, the fine-tuning dataset, and the OpenVLA LoRA fine-tuning code for the MyCobot 280 M5.",
@@ -75,19 +88,6 @@
       "org": "Division of Intelligent Robotics, DGIST",
       "role": "Undergraduate Researcher",
       "start": "2025.10"
-    },
-    {
-      "advisor": "Sukho Song",
-      "bullets": [
-        "Reviewed the state of the art in next-generation humanoid hand mechanisms and end-effector types.",
-        "Proposed a magnetism-based simulation pipeline to predict the kinematic behavior of soft robotic grippers."
-      ],
-      "end": "2026.04",
-      "lab": "Bio-integrated Robotics Lab (BiRL)",
-      "links": [],
-      "org": "Department of Robotics and Mechatronics Engineering, DGIST",
-      "role": "Undergraduate Researcher",
-      "start": "2026.02"
     }
   ],
   "publications": [
