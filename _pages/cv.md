@@ -7,6 +7,8 @@ generated: lab-assistant-cv
 ---
 {% include base_path %}
 
+[Download CV (PDF)]({{ base_path }}/files/cv.pdf)
+
 
 Education
 ======

@@ -93,7 +93,16 @@
   "publications": [
     {
       "authors": "Junhyeok Lee*, Yuseong Cheon*, Sangwoo Han, Chihun Yu, Hyesung Lee, Jeongseob Lee, Yongseok Lee",
-      "links": [],
+      "links": [
+        {
+          "label": "project page",
+          "url": "https://junhyeoklee9396.github.io/PIVOT/"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02921"
+        }
+      ],
       "status": "under review",
       "title": "PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects",
       "venue": "",
@@ -104,7 +113,20 @@
     },
     {
       "authors": "Minjae Kim*, Junhyeok Lee*, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee",
-      "links": [],
+      "links": [
+        {
+          "label": "project page",
+          "url": "https://mjkim001130.github.io/barsrl/"
+        },
+        {
+          "label": "paper",
+          "url": "https://mjkim001130.github.io/barsrl/static/bars_rl_iclr2027.pdf"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/mjkim001130/barsrl"
+        }
+      ],
       "status": "accepted",
       "title": "BARS-RL: Bimanual Articulated-object manipulation under Resistance with Stabilization",
       "venue": "International Conference on Learning Representations (ICLR 2027)",
