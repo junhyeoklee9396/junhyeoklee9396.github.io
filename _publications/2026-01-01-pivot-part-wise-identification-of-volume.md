@@ -15,4 +15,4 @@ video: "/images/publications/pivot.mp4"
 summary: "A human-in-the-loop pipeline in which a robot arm with a force-torque sensor identifies the volume and density of each part of an articulated object, producing sim-ready assets that move like the real object."
 generated: lab-assistant-cv
 ---
-[project page](https://junhyeoklee9396.github.io/PIVOT/) · [arXiv](https://arxiv.org/abs/2612.02921)
+[project page](https://junhyeoklee9396.github.io/PIVOT/) · [paper](https://arxiv.org/pdf/2612.02921)
