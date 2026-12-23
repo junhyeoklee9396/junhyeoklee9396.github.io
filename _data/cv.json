@@ -148,6 +148,24 @@
       "image": "/images/publications/group-orbit.jpg"
     },
     {
+      "authors": "Junhyeok Lee, Minjae Kim, Junhan Jeong, Yongseok Lee",
+      "links": [],
+      "status": "accepted",
+      "title": "Bimanual Force Allocation for Opening Unanchored Articulated Objects under Opening Resistance",
+      "venue": "Society for Computational Design and Engineering 2027 Winter Conference (in Korean)",
+      "year": "2027",
+      "summary": "A reinforcement learning policy in which one arm pulls the handle while the other presses the body down, trained around the ratio of breakaway force to base friction to open appliances that are not fixed to the table."
+    },
+    {
+      "authors": "Junhyeok Lee, Yuseong Cheon, Sangwoo Han, Chihun Yu, Yongseok Lee",
+      "links": [],
+      "status": "accepted",
+      "title": "Part-Wise Volume and Density Identification of Articulated Objects for Sim-Ready Assets",
+      "venue": "Korea Robotics Society Annual Conference (KRoC 2027, in Korean)",
+      "year": "2027",
+      "summary": "A human-in-the-loop pipeline that corrects the volume of each part from depth measurements and identifies part densities from robot wrench measurements, tested on real articulated objects."
+    },
+    {
       "authors": "Hyesung Lee, Junhyeok Lee, Kyutae Lee, Yongseok Lee",
       "links": [],
       "status": "accepted",
