@@ -62,7 +62,7 @@ Activities
 Skills
 ======
 * **Programming**: Python, C++, C#
-* **Robotics**: ROS 2, camera-robot calibration, URDF, SLAM, LeRobot (SO-101), MyCobot 280
+* **Robotics**: ROS 2, camera-robot calibration, URDF, SLAM, RB5-850E, Franka Panda, Franka FR3, MyCobot 280, LeRobot (SO-101)
 * **Machine Learning**: PyTorch, OpenVLA (LoRA fine-tuning), LeRobot ACT, YOLO
 * **Simulation**: Isaac Sim, Unity
 * **Hardware & Design**: SolidWorks, Intel RealSense D455

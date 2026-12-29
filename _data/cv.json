@@ -231,7 +231,7 @@
     },
     {
       "category": "Robotics",
-      "items": "ROS 2, camera-robot calibration, URDF, SLAM, LeRobot (SO-101), MyCobot 280"
+      "items": "ROS 2, camera-robot calibration, URDF, SLAM, RB5-850E, Franka Panda, Franka FR3, MyCobot 280, LeRobot (SO-101)"
     },
     {
       "category": "Machine Learning",
