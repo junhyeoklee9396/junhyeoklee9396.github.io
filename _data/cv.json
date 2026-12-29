@@ -227,19 +227,23 @@
   "skills": [
     {
       "category": "Programming",
-      "items": "Python, C++, C#"
+      "items": "Python, C++, C#, MATLAB"
     },
     {
       "category": "Robotics",
-      "items": "ROS 2, camera-robot calibration, URDF, SLAM, RB5-850E, Franka Panda, Franka FR3, MyCobot 280, LeRobot (SO-101)"
+      "items": "ROS 2, URDF, camera-robot calibration, force/torque sensing, physical property identification"
+    },
+    {
+      "category": "Robot Platforms",
+      "items": "RB5-850E, Franka Panda, Franka FR3, MyCobot 280, SO-101"
     },
     {
       "category": "Machine Learning",
-      "items": "PyTorch, OpenVLA (LoRA fine-tuning), LeRobot ACT, YOLO"
+      "items": "PyTorch, reinforcement learning (PPO), VLA fine-tuning (OpenVLA, LoRA), imitation learning (LeRobot ACT), YOLO"
     },
     {
       "category": "Simulation",
-      "items": "Isaac Sim, Unity"
+      "items": "Isaac Sim, Isaac Lab, Unity"
     },
     {
       "category": "Hardware & Design",
