@@ -1,0 +1,30 @@
+/* ==========================================================================
+   Line wrapping: do not leave a single word on the last line
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6,
+.la-pub-body,
+.la-pub-body > .la-pub-summary,
+.archive__item-title,
+.author__bio {
+  text-wrap: balance;
+}
+
+p, li, dd, blockquote, figcaption,
+.archive__item-excerpt {
+  text-wrap: balance; /* browsers without "pretty" (Firefox) */
+  text-wrap: pretty;
+}
+
+/* Publication rows: title, authors, venue and links wrap separately
+   (as one block split by <br>, only its very last line would be evened out) */
+.la-pub-body > br {
+  display: none;
+}
+
+.la-pub-body > .la-pub-title,
+.la-pub-body > .la-pub-authors,
+.la-pub-body > .la-pub-links {
+  display: block;
+  width: fit-content;
+}

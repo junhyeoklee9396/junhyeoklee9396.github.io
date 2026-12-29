@@ -12,7 +12,7 @@ generated: lab-assistant-cv
 
 Education
 ======
-* **Daegu Gyeongbuk Institute of Science and Technology (DGIST)** — B.S., Mechanical Engineering & Electrical Engineering (GPA 3.67/4.30), 2021.02 – 2028.02 (expected)
+* **Daegu Gyeongbuk Institute of Science and Technology (DGIST)** — B.S., Mechanical Engineering & Electrical Engineering (GPA 3.74/4.30), 2021.02 – 2028.02 (expected)
 
 Research Experience
 ======
