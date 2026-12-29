@@ -234,6 +234,10 @@
       "items": "ROS 2, URDF, camera-robot calibration, force/torque sensing, physical property identification"
     },
     {
+      "category": "Control",
+      "items": "Position, velocity, PID, force/torque, hybrid position/force, and operational space control (OSC)"
+    },
+    {
       "category": "Robot Platforms",
       "items": "RB5-850E, Franka Panda, Franka FR3, MyCobot 280, SO-101"
     },

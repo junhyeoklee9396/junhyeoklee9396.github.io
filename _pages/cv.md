@@ -63,6 +63,7 @@ Skills
 ======
 * **Programming**: Python, C++, C#, MATLAB
 * **Robotics**: ROS 2, URDF, camera-robot calibration, force/torque sensing, physical property identification
+* **Control**: Position, velocity, PID, force/torque, hybrid position/force, and operational space control (OSC)
 * **Robot Platforms**: RB5-850E, Franka Panda, Franka FR3, MyCobot 280, SO-101
 * **Machine Learning**: PyTorch, reinforcement learning (PPO), VLA fine-tuning (OpenVLA, LoRA), imitation learning (LeRobot ACT), YOLO
 * **Simulation**: Isaac Sim, Isaac Lab, Unity
