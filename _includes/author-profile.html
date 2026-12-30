@@ -16,6 +16,7 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {% if site.data.cv.basics.name_local and site.data.cv.basics.name_local != "" and author.name == site.author.name %}<p class="author__pronouns" lang="ko">{{ site.data.cv.basics.name_local }}</p>{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>

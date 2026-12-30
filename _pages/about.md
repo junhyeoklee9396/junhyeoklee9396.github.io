@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Junhyeok Lee (이준혁) - Robotics, DGIST"
+description: "Junhyeok Lee (이준혁), undergraduate researcher in robotics at the ROBIN Lab, DGIST. Robot learning, articulated objects, bimanual manipulation, and VLA models."
 author_profile: true
 redirect_from: 
   - /about/
